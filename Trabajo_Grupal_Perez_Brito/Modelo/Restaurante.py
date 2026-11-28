@@ -1,5 +1,5 @@
-from Modelo.Plato import Plato
 from Modelo.Pedido import Pedido
+from Modelo.Plato import Plato
 
 
 class Restaurante:
