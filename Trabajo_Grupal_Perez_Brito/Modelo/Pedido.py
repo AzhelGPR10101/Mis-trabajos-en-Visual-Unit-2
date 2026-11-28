@@ -1,13 +1,18 @@
 from datetime import datetime
 
+
 class Pedido:
-    def __init__(self, numero, codigo_plato, mesa, cantidad, total, fecha=None, estado="activo"):
+    def __init__(
+        self, numero, codigo_plato, mesa, cantidad, total, fecha=None, estado="activo"
+    ):
         self.numero = numero
         self.codigo_plato = codigo_plato
         self.mesa = mesa
         self.cantidad = cantidad
         self.total = total
-        self.fecha = fecha if fecha is not None else datetime.now().strftime("%Y-%m-%d %H:%M")
+        self.fecha = (
+            fecha if fecha is not None else datetime.now().strftime("%Y-%m-%d %H:%M")
+        )
         self.estado = estado
         self.validar()
 
