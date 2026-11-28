@@ -4,8 +4,8 @@ class ControladorRestaurante:
         self.vista = vista
 
     def ejecutar(self):
-        salir = False
-        while not salir:
+        opcion = ""
+        while opcion != "8":
             self.vista.mostrar_menu()
             opcion = self.vista.pedir_opcion()
             try:
@@ -26,7 +26,6 @@ class ControladorRestaurante:
                 elif opcion == "8":
                     self.restaurante.guardar()
                     self.vista.mostrar_mensaje("Datos guardados. Hasta luego.")
-                    salir = True
                 else:
                     self.vista.mostrar_error("Error: opción no válida.")
             except ValueError as error:
