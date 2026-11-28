@@ -29,6 +29,3 @@ class Plato:
 
     def a_linea(self):
         return f"{self.codigo},{self.nombre},{self.precio},{self.porciones}\n"
-
-    def __str__(self):
-        return f"{self.codigo:<8} {self.nombre:<22} ${self.precio:>7.2f} {self.porciones:>10}"

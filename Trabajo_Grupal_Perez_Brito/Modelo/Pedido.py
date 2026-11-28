@@ -24,9 +24,3 @@ class Pedido:
 
     def a_linea(self):
         return f"{self.numero},{self.codigo_plato},{self.mesa},{self.cantidad},{self.total},{self.fecha},{self.estado}\n"
-
-    def __str__(self):
-        return (
-            f"{self.numero:<8} {self.codigo_plato:<8} {self.mesa:<6} "
-            f"{self.cantidad:<10} ${self.total:>7.2f}  {self.fecha:<17} {self.estado:<10}"
-        )
