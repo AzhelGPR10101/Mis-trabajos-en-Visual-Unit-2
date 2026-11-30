@@ -1,6 +1,6 @@
 from Controlador.ControladorRestaurante import ControladorRestaurante
 from Modelo.Restaurante import Restaurante
-from Vista.VistaRestaurante import VistaRestaurante
+from Vista.VistaRestaurante import VistaCompacta, VistaRestaurante
 
 
 def main():
