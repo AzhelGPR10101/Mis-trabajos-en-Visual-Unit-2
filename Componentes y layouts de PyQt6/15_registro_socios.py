@@ -86,10 +86,7 @@ def guardar():
         )
         return
 
-    if rb_masculino.isChecked():
-        genero = "Masculino"
-    elif rb_femenino.isChecked():
-        genero = "Femenino"
+    genero = "Masculino" if rb_masculino.isChecked() else "Femenino"
 
     terminos = "Sí" if chk_terminos.isChecked() else "No"
 
