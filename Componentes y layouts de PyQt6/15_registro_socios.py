@@ -77,12 +77,19 @@ def guardar():
         QMessageBox.critical(ventana, "Error", "La cédula no es válida.")
         return
 
+    if not rb_masculino.isChecked() and not rb_femenino.isChecked():
+        QMessageBox.warning(ventana, "Advertencia", "Seleccione un género.")
+        return
+    if not chk_terminos.isChecked():
+        QMessageBox.warning(
+            ventana, "Advertencia", "Debe aceptar los términos y condiciones."
+        )
+        return
+
     if rb_masculino.isChecked():
         genero = "Masculino"
     elif rb_femenino.isChecked():
         genero = "Femenino"
-    else:
-        genero = "No especificado"
 
     terminos = "Sí" if chk_terminos.isChecked() else "No"
 
@@ -124,13 +131,19 @@ def validar_cedula(cedula):
         return False
     return True
 
+
 def eliminar():
     fila_seleccionada = tabla.currentRow()
     if fila_seleccionada >= 0:
         tabla.removeRow(fila_seleccionada)
-        QMessageBox.information(ventana, "Información", "Socio eliminado correctamente.")
+        QMessageBox.information(
+            ventana, "Información", "Socio eliminado correctamente."
+        )
     else:
-        QMessageBox.warning(ventana, "Advertencia", "Seleccione un socio para eliminar.")
+        QMessageBox.warning(
+            ventana, "Advertencia", "Seleccione un socio para eliminar."
+        )
+
 
 lhorizontal.btn_guardar = QPushButton("Guardar socio")
 lhorizontal.btn_guardar.clicked.connect(guardar)
