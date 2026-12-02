@@ -23,7 +23,7 @@ from PyQt6.QtWidgets import (
 app = QApplication(sys.argv)
 ventana = QMainWindow()
 ventana.setWindowTitle("REGISTRO DE SOCIOS")
-ventana.resize(625, 650)
+ventana.resize(750, 650)
 contenedor = QWidget()
 columna = QVBoxLayout()
 lhorizontal = QHBoxLayout()
