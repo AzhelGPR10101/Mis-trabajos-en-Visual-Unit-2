@@ -87,15 +87,14 @@ Reglas que valida el modelo: nombre obligatorio y sin comas, precio y cantidad m
 
 | Prueba | Resultado esperado | Captura |
 |---|---|---|
-| Al abrir | Se ven los 3 platos iniciales (Almuerzo ejecutivo, Mote pillo, Cuy asado) | ![Inicio](caso_14/Capturas/caso14_1_inicio.png) |
-| Registrar un plato nuevo | Recibe el código 4; con el nombre vacío sale un error | ![Registro de plato](caso_14/Capturas/caso14_2_plato.png) |
-| Pedido: código 1, cantidad 2, mesa 5 | Pedido N.º 1 registrado. Total: $7.00. Quedan 38 porciones | ![Registro de pedido](caso_14/Capturas/caso14_3_pedido.png) |
-| Pedido: código 2, mesa 25 | Error: la mesa debe estar entre 1 y 20 | ![Validación de mesa](caso_14/Capturas/caso14_4_mesa.png) |
-| Pedido con el código 9 | Error: no existe ese código | ![Validación de código](caso_14/Capturas/caso14_5_codigo.png) |
-| Anular el pedido 1 | Se devuelven 2 porciones al código 1 | ![Anulación de pedido](caso_14/Capturas/caso14_6_anular.png) |
-| Anular el pedido 1 otra vez | Error: el pedido ya está anulado | ![Pedido ya anulado](caso_14/Capturas/caso14_7_anulado.png) |
-| Guardar y salir, y volver a ejecutar | Los datos se conservan | ![Persistencia de datos](caso_14/Capturas/caso14_8_persistencia.png) |
-
+| Al abrir | Se ven los 3 platos iniciales (Almuerzo ejecutivo, Mote pillo, Cuy asado) | ![Inicio](caso_14/Capturas/inicio.png) |
+| Registrar un plato nuevo | Recibe el código 4; con el nombre vacío sale un error | ![Registro de plato](caso_14/Capturas/plato.png) |
+| Pedido: código 1, cantidad 2, mesa 5 | Pedido N.º 1 registrado. Total: $7.00. Quedan 38 porciones | ![Registro de pedido](caso_14/Capturas/pedido.png) |
+| Pedido: código 2, mesa 25 | Error: la mesa debe estar entre 1 y 20 | ![Validación de mesa](caso_14/Capturas/mesa.png) |
+| Pedido con el código 9 | Error: no existe ese código | ![Validación de código](caso_14/Capturas/codigo.png) |
+| Anular el pedido 1 | Se devuelven 2 porciones al código 1 | ![Anulación de pedido](caso_14/Capturas/anular.png) |
+| Anular el pedido 1 otra vez | Error: el pedido ya está anulado | ![Pedido ya anulado](caso_14/Capturas/anulado.png) |
+| Guardar y salir, y volver a ejecutar | Los datos se conservan | ![Persistencia de datos](caso_14/Capturas/persistencia.png) |
 ## Qué hizo cada integrante
 
 ### Santiago Brito
