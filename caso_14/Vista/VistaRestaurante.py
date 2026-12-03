@@ -58,3 +58,34 @@ class VistaRestaurante(QMainWindow):
 
     def limpiar_busqueda(self):
         self.txt_buscar.clear()
+
+    # ---------- mostrar ----------
+    def mostrar_platos(self, platos):
+        self.tabla_platos.setRowCount(0)
+        for p in platos:
+            self._agregar_fila(self.tabla_platos,
+                               [p.codigo, p.nombre, f"${p.precio:.2f}", p.porciones])
+        total = len(platos)
+        self.lbl_resultados.setText(f"{total} plato" + ("" if total == 1 else "s"))
+
+    def mostrar_pedidos(self, pedidos):
+        self.tabla_pedidos.setRowCount(0)
+        for p in pedidos:
+            self._agregar_fila(self.tabla_pedidos,
+                               [p.numero, p.codigo_plato, p.mesa, p.cantidad,
+                                f"${p.total:.2f}", p.fecha, p.estado])
+
+    def _agregar_fila(self, tabla, valores):
+        fila = tabla.rowCount()
+        tabla.insertRow(fila)
+        for col, valor in enumerate(valores):
+            tabla.setItem(fila, col, QTableWidgetItem(str(valor)))
+
+    def mostrar_reporte(self, r):
+        self.lbl_total_platos.setText(str(r["total_platos"]))
+        self.lbl_total_porciones.setText(str(r["porciones_disponibles"]))
+        self.lbl_activos.setText(str(r["pedidos_activos"]))
+        self.lbl_anulados.setText(str(r["pedidos_anulados"]))
+        self.lbl_vendido.setText(f"${r['total_vendido']:.2f}")
+        nombres = [p.nombre for p in r["bajo_stock"]]
+        self.lbl_bajo_stock.setText(", ".join(nombres) if nombres else "Ninguno")
