@@ -23,9 +23,6 @@
       <height>881</height>
      </rect>
     </property>
-    <property name="styleSheet">
-     <string notr="true"/>
-    </property>
     <widget class="QFrame" name="tarjeta_platos">
      <property name="geometry">
       <rect>
@@ -98,9 +95,6 @@
         <bold>true</bold>
        </font>
       </property>
-      <property name="styleSheet">
-       <string notr="true"/>
-      </property>
       <property name="text">
        <string>Platos</string>
       </property>
@@ -159,7 +153,7 @@
        </font>
       </property>
       <property name="text">
-       <string>&quot;1 resultado&quot;	</string>
+       <string></string>
       </property>
      </widget>
     </widget>
@@ -192,9 +186,6 @@
         <pointsize>12</pointsize>
         <bold>true</bold>
        </font>
-      </property>
-      <property name="styleSheet">
-       <string notr="true"/>
       </property>
       <property name="text">
        <string>Reporte</string>
@@ -423,14 +414,11 @@
         <bold>true</bold>
        </font>
       </property>
-      <property name="styleSheet">
-       <string notr="true"/>
-      </property>
       <property name="text">
        <string>Pedidos</string>
       </property>
      </widget>
-     <widget class="QTableWidget" name="tableWidget_2">
+     <widget class="QTableWidget" name="tabla_pedidos">
       <property name="geometry">
        <rect>
         <x>20</x>
@@ -489,7 +477,7 @@
       </rect>
      </property>
      <property name="text">
-      <string>TextLabel</string>
+      <string></string>
      </property>
      <property name="scaledContents">
       <bool>true</bool>
@@ -510,9 +498,6 @@
        <bold>false</bold>
       </font>
      </property>
-     <property name="styleSheet">
-      <string notr="true"/>
-     </property>
      <property name="text">
       <string>Guardar y Salir</string>
      </property>
@@ -525,9 +510,6 @@
        <width>411</width>
        <height>211</height>
       </rect>
-     </property>
-     <property name="styleSheet">
-      <string notr="true"/>
      </property>
      <property name="frameShape">
       <enum>QFrame::Shape::StyledPanel</enum>
@@ -549,9 +531,6 @@
         <pointsize>12</pointsize>
         <bold>true</bold>
        </font>
-      </property>
-      <property name="styleSheet">
-       <string notr="true"/>
       </property>
       <property name="text">
        <string>Registrar plato</string>
@@ -605,9 +584,6 @@
         <height>34</height>
        </rect>
       </property>
-      <property name="styleSheet">
-       <string notr="true"/>
-      </property>
       <property name="text">
        <string>Registrar Plato</string>
       </property>
@@ -621,9 +597,6 @@
        <width>411</width>
        <height>211</height>
       </rect>
-     </property>
-     <property name="styleSheet">
-      <string notr="true">QFrame#tarjeta_plato { background: #FFFFFF; border: 1px solid #D5DCE6; border-radius: 8px; }</string>
      </property>
      <property name="frameShape">
       <enum>QFrame::Shape::StyledPanel</enum>
@@ -645,9 +618,6 @@
         <pointsize>12</pointsize>
         <bold>true</bold>
        </font>
-      </property>
-      <property name="styleSheet">
-       <string notr="true"/>
       </property>
       <property name="text">
        <string>Registrar Pedido</string>
@@ -701,9 +671,6 @@
         <height>34</height>
        </rect>
       </property>
-      <property name="styleSheet">
-       <string notr="true"/>
-      </property>
       <property name="text">
        <string>Registrar Pedido</string>
       </property>
@@ -717,9 +684,6 @@
        <width>411</width>
        <height>211</height>
       </rect>
-     </property>
-     <property name="styleSheet">
-      <string notr="true">QFrame#tarjeta_plato { background: #FFFFFF; border: 1px solid #D5DCE6; border-radius: 8px; }</string>
      </property>
      <property name="frameShape">
       <enum>QFrame::Shape::StyledPanel</enum>
@@ -741,9 +705,6 @@
         <pointsize>12</pointsize>
         <bold>true</bold>
        </font>
-      </property>
-      <property name="styleSheet">
-       <string notr="true"/>
       </property>
       <property name="text">
        <string>Anular Pedido</string>
@@ -822,12 +783,11 @@
       </rect>
      </property>
      <property name="text">
-      <string>mensaje</string>
+      <string>Listo</string>
      </property>
     </widget>
    </widget>
   </widget>
-  <widget class="QStatusBar" name="statusbar"/>
  </widget>
  <resources/>
  <connections/>
