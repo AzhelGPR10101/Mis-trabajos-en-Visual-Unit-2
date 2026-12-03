@@ -89,3 +89,35 @@ class VistaRestaurante(QMainWindow):
         self.lbl_vendido.setText(f"${r['total_vendido']:.2f}")
         nombres = [p.nombre for p in r["bajo_stock"]]
         self.lbl_bajo_stock.setText(", ".join(nombres) if nombres else "Ninguno")
+
+    # ---------- mensajes y errores ----------
+    def mostrar_mensaje(self, texto):
+        self._estado(texto, False)
+
+    def mostrar_error(self, texto):
+        self._estado(texto, True)
+
+    def _estado(self, texto, error):
+        self.lbl_estado.setText(texto)
+        self._repintar(self.lbl_estado, error)
+
+    def marcar_errores(self, campos):
+        for nombre in CAMPOS:
+            self._repintar(getattr(self, nombre), nombre in campos)
+
+    def _repintar(self, widget, error):
+        widget.setProperty("error", error)
+        widget.style().unpolish(widget)
+        widget.style().polish(widget)
+
+
+class VistaCompacta(VistaRestaurante):
+    def mostrar_platos(self, platos):
+        self.tabla_platos.setRowCount(0)
+        for p in platos:
+            estado = "[OK]" if p.porciones >= 5 else "[BAJO]"
+            self._agregar_fila(self.tabla_platos,
+                               [f"{estado} #{p.codigo}", p.nombre,
+                                f"${p.precio:.2f}", p.porciones])
+        total = len(platos)
+        self.lbl_resultados.setText(f"{total} plato" + ("" if total == 1 else "s"))
