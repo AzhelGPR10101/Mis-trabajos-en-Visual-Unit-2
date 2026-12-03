@@ -8,8 +8,8 @@ TEC Azuay · POO II · Período 2026-2P
 
 | Nombre | Usuario de GitHub |
 |---|---|
-| Santiago Rubio | @usuario |
-| Gerard Perez | @usuario |
+| Santiago Rubio | @Santiago444444|
+| Gerard Perez | @AzhelGPR10101 |
 
 ## Contenido del repositorio
 
