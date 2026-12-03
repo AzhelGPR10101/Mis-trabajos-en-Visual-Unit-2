@@ -8,34 +8,50 @@ TEC Azuay · POO II · Período 2026-2P
 
 | Nombre | Usuario de GitHub |
 |---|---|
-| Santiago Brito | @Santiago444444|
-| Gerard Perez | @AzhelGPR10101 |
+| Santiago Brito | [@Santiago444444](https://github.com/Santiago444444) |
+| Gerard Perez | [@AzhelGPR10101](https://github.com/AzhelGPR10101) |
 
 ## Contenido del repositorio
 
-```
+```text
 .
 ├── README.md
-├── capturas/              Capturas de las pruebas
-└── caso_14/               Caso 14: Restaurante «Menú del día»
+└── caso_14/
     ├── main.py
     ├── estilo.qss
-    ├── Modelo/            Plato.py, Pedido.py, Restaurante.py
-    ├── Vista/             VistaRestaurante.py, ventana_restaurante.ui
-    └── Controlador/       ControladorRestaurante.py
+    ├── Modelo/
+    │   ├── Plato.py
+    │   ├── Pedido.py
+    │   └── Restaurante.py
+    ├── Vista/
+    │   ├── VistaRestaurante.py
+    │   └── ventana_restaurante.ui
+    ├── Controlador/
+    │   └── ControladorRestaurante.py
+    └── Capturas/
+        ├── caso14_1_inicio.png
+        ├── caso14_2_plato.png
+        ├── caso14_3_pedido.png
+        ├── caso14_4_mesa.png
+        ├── caso14_5_codigo.png
+        ├── caso14_6_anular.png
+        ├── caso14_7_anulado.png
+        └── caso14_8_persistencia.png
 ```
 
 ## Cómo ejecutar
 
 Requisitos: **Python 3.12 o 3.13** y **PyQt6**.
 
-```
+Instalar dependencia:
+
+```bash
 pip install PyQt6
 ```
 
-Caso 14:
+Ejecutar el Caso 14:
 
-```
+```bash
 cd caso_14
 python main.py
 ```
@@ -67,24 +83,40 @@ Reglas que valida el modelo: nombre obligatorio y sin comas, precio y cantidad m
 | 7. Reporte general | Panel «Reporte» |
 | 8. Salir (guarda los archivos) | Botón «Guardar y salir» |
 
-### caso_14
+### Pruebas del caso 14
 
 | Prueba | Resultado esperado | Captura |
 |---|---|---|
-| Al abrir | Se ven los 3 platos iniciales (Almuerzo ejecutivo, Mote pillo, Cuy asado) | ![](capturas/caso14_1_inicio.png) |
-| Registrar un plato nuevo | Recibe el código 4; con el nombre vacío sale un error | ![](capturas/caso14_2_plato.png) |
-| Pedido: código 1, cantidad 2, mesa 5 | Pedido N.º 1 registrado. Total: $7.00. Quedan 38 porciones | ![](capturas/caso14_3_pedido.png) |
-| Pedido: código 2, mesa 25 | Error: la mesa debe estar entre 1 y 20 | ![](capturas/caso14_4_mesa.png) |
-| Pedido con el código 9 | Error: no existe ese código | ![](capturas/caso14_5_codigo.png) |
-| Anular el pedido 1 | Se devuelven 2 porciones al código 1 | ![](capturas/caso14_6_anular.png) |
-| Anular el pedido 1 otra vez | Error: el pedido ya está anulado | ![](capturas/caso14_7_anulado.png) |
-| Guardar y salir, y volver a ejecutar | Los datos se conservan | ![](capturas/caso14_8_persistencia.png) |
+| Al abrir | Se ven los 3 platos iniciales (Almuerzo ejecutivo, Mote pillo, Cuy asado) | ![Inicio](caso_14/Capturas/caso14_1_inicio.png) |
+| Registrar un plato nuevo | Recibe el código 4; con el nombre vacío sale un error | ![Registro de plato](caso_14/Capturas/caso14_2_plato.png) |
+| Pedido: código 1, cantidad 2, mesa 5 | Pedido N.º 1 registrado. Total: $7.00. Quedan 38 porciones | ![Registro de pedido](caso_14/Capturas/caso14_3_pedido.png) |
+| Pedido: código 2, mesa 25 | Error: la mesa debe estar entre 1 y 20 | ![Validación de mesa](caso_14/Capturas/caso14_4_mesa.png) |
+| Pedido con el código 9 | Error: no existe ese código | ![Validación de código](caso_14/Capturas/caso14_5_codigo.png) |
+| Anular el pedido 1 | Se devuelven 2 porciones al código 1 | ![Anulación de pedido](caso_14/Capturas/caso14_6_anular.png) |
+| Anular el pedido 1 otra vez | Error: el pedido ya está anulado | ![Pedido ya anulado](caso_14/Capturas/caso14_7_anulado.png) |
+| Guardar y salir, y volver a ejecutar | Los datos se conservan | ![Persistencia de datos](caso_14/Capturas/caso14_8_persistencia.png) |
 
 ## Qué hizo cada integrante
 
-| Integrante | Aporte |
-|---|---|
-| Santiago Brito | _Escriba aquí lo que realmente hizo_ |
-| Gerard Perez | _Escriba aquí lo que realmente hizo_ |
+### Santiago Brito
 
-El detalle completo está en el historial de commits del repositorio.
+- Desarrollo de la estructura base de las vistas.
+- Implementación de métodos de lectura y limpieza de datos.
+- Implementación del manejo de mensajes y validaciones.
+- Desarrollo y actualización de las vistas y reportes.
+- Modificaciones y correcciones en el archivo principal (`main.py`).
+- Integración de imágenes en el proyecto.
+- Corrección de errores relacionados con la interfaz y el funcionamiento del proyecto MVC.
+
+### Gerard Perez
+
+- Organización y adaptación de los modelos para cumplir con la separación de responsabilidades del patrón MVC.
+- Desarrollo del `ControladorRestaurante` y del archivo principal.
+- Implementación y corrección del método `ejecutar` del controlador.
+- Adaptación del proyecto a PyQt6.
+- Diseño e integración de la interfaz gráfica mediante Qt Designer.
+- Obtención e integración del logotipo del proyecto.
+- Corrección de errores en los archivos `.ui` y configuración de la ventana.
+- Organización de imports y documentación mediante docstrings.
+
+El detalle completo de los cambios realizados por cada integrante se encuentra en el historial de commits del repositorio.
