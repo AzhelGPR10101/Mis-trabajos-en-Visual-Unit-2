@@ -28,3 +28,33 @@ class VistaRestaurante(QMainWindow):
             tabla.verticalHeader().setVisible(False)
             tabla.setEditTriggers(QAbstractItemView.EditTrigger.NoEditTriggers)
             tabla.setSelectionBehavior(QAbstractItemView.SelectionBehavior.SelectRows)
+
+    # ---------- leer lo escrito ----------
+    def datos_plato(self):
+        return (self.txt_nombre_plato.text(), self.txt_precio.text(),
+                self.txt_porciones.text())
+
+    def datos_pedido(self):
+        return (self.txt_codigo_plato.text(), self.txt_mesa.text(),
+                self.txt_cantidad.text())
+
+    def numero_pedido(self):
+        return self.txt_numero_pedido.text()
+
+    def texto_busqueda(self):
+        return self.txt_buscar.text()
+
+    # ---------- limpiar ----------
+    def limpiar_plato(self):
+        for caja in (self.txt_nombre_plato, self.txt_precio, self.txt_porciones):
+            caja.clear()
+
+    def limpiar_pedido(self):
+        for caja in (self.txt_codigo_plato, self.txt_mesa, self.txt_cantidad):
+            caja.clear()
+
+    def limpiar_anular(self):
+        self.txt_numero_pedido.clear()
+
+    def limpiar_busqueda(self):
+        self.txt_buscar.clear()
