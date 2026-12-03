@@ -1,0 +1,63 @@
+/* ===== Base ===== */
+QMainWindow, QWidget#centralwidget, QWidget#contenedor { background-color: #EEF2F7; }
+QWidget { font-family: "Segoe UI"; font-size: 10pt; color: #1F2937; }
+QLabel { background: transparent; }
+
+/* ===== Tarjetas ===== */
+QFrame#tarjeta_plato, QFrame#tarjeta_pedido, QFrame#tarjeta_anular,
+QFrame#tarjeta_platos, QFrame#tarjeta_pedidos, QFrame#panel_reporte {
+    background: #FFFFFF; border: 1px solid #D5DCE6; border-radius: 8px; }
+
+/* ===== Cabecera ===== */
+QLabel#lbl_titulo { font-size: 15pt; font-weight: bold; color: #1A1F5C; }
+QLabel#lbl_subtitulo, QLabel#lbl_resultados { font-size: 9pt; color: #6B7280; }
+
+/* ===== Títulos de tarjetas ===== */
+QLabel#lbl_titulo_plato, QLabel#lbl_titulo_pedido, QLabel#lbl_titulo_anular,
+QLabel#lbl_titulo_platos, QLabel#lbl_titulo_pedidos, QLabel#lbl_titulo_reporte {
+    font-size: 12pt; font-weight: bold; color: #1A1F5C; }
+
+/* ===== Campos ===== */
+QLineEdit { min-height: 32px; padding: 0 8px; background: #FFFFFF; color: #1F2937;
+            border: 1px solid #C9D1DC; border-radius: 5px;
+            placeholder-text-color: #7B8494; }
+QLineEdit:hover { border: 1px solid #9AA6D6; }
+QLineEdit:focus { border: 1px solid #3949AB; }
+QLineEdit:disabled { background: #F3F5F9; color: #A3ABB8; border: 1px solid #E5E9F0; }
+QLineEdit[error="true"] { border: 1px solid #C62828; background: #FDECEA; }
+
+/* ===== Botones ===== */
+QPushButton { min-height: 32px; padding: 0 14px; background: #FFFFFF; color: #1F2937;
+              border: 1px solid #C9D1DC; border-radius: 5px; font-weight: bold; }
+QPushButton:hover { background: #F3F5F9; }
+QPushButton#btn_registrar_plato, QPushButton#btn_registrar_pedido {
+    background: #3949AB; border: 1px solid #3949AB; color: #FFFFFF; }
+QPushButton#btn_registrar_plato:hover, QPushButton#btn_registrar_pedido:hover {
+    background: #303F9F; }
+QPushButton#btn_anular { color: #C62828; border: 1px solid #C62828; }
+QPushButton#btn_anular:hover { background: #FDECEA; }
+
+/* ===== Tablas ===== */
+QTableWidget { background: #FFFFFF; color: #1F2937; border: none; gridline-color: #E5E9F0;
+               alternate-background-color: #F7F9FC;
+               selection-background-color: #DDE3F8; selection-color: #1A1F5C; }
+QHeaderView::section { background: #1A1F5C; color: #FFFFFF; font-weight: bold;
+                       padding: 4px; border: none; }
+
+/* ===== Reporte ===== */
+QFrame#caja_platos, QFrame#caja_porciones, QFrame#caja_activos,
+QFrame#caja_anulados, QFrame#caja_vendido {
+    background: #EEF2F7; border: none; border-radius: 6px; }
+QFrame#caja_bajo_stock { background: #FFF4E0; border: none; border-radius: 6px; }
+
+QLabel#lbl_cap_platos, QLabel#lbl_cap_porciones, QLabel#lbl_cap_activos,
+QLabel#lbl_cap_anulados, QLabel#lbl_cap_vendido { font-size: 9pt; color: #6B7280; }
+QLabel#lbl_cap_bajo_stock { font-size: 9pt; color: #8A5A00; }
+
+QLabel#lbl_total_platos, QLabel#lbl_total_porciones, QLabel#lbl_activos,
+QLabel#lbl_anulados, QLabel#lbl_vendido { font-size: 18pt; font-weight: bold; color: #1A1F5C; }
+QLabel#lbl_bajo_stock { font-size: 13pt; font-weight: bold; color: #8A5A00; }
+
+/* ===== Barra de mensajes ===== */
+QLabel#lbl_estado { min-height: 36px; padding: 0 12px; background: #E6F4EA; color: #1E6B3A; }
+QLabel#lbl_estado[error="true"] { background: #FDECEA; color: #C62828; }
