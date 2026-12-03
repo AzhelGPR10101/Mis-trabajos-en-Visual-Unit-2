@@ -84,7 +84,7 @@ Reglas que valida el modelo: nombre obligatorio y sin comas, precio y cantidad m
 
 | Integrante | Aporte |
 |---|---|
-| Santiago Rubio | _Escriba aquí lo que realmente hizo_ |
+| Santiago Brito | _Escriba aquí lo que realmente hizo_ |
 | Gerard Perez | _Escriba aquí lo que realmente hizo_ |
 
 El detalle completo está en el historial de commits del repositorio.
