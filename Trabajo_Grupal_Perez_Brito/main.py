@@ -1,21 +1,14 @@
-import sys
-from pathlib import Path
-
-from PyQt6.QtWidgets import QApplication
-
 from Controlador.ControladorRestaurante import ControladorRestaurante
 from Modelo.Restaurante import Restaurante
-from Vista.VistaRestaurante import VistaRestaurante
+from Vista.VistaRestaurante import VistaCompacta, VistaRestaurante
 
-CARPETA = Path(__file__).parent
 
-app = QApplication(sys.argv)
-app.setStyle("Fusion")
-app.setStyleSheet((CARPETA / "estilo.qss").read_text(encoding="utf-8"))
+def main():
+    restaurante = Restaurante()
+    vista = VistaRestaurante()
+    controlador = ControladorRestaurante(restaurante, vista)
+    controlador.ejecutar()
 
-restaurante = Restaurante(str(CARPETA / "platos.txt"), str(CARPETA / "pedidos.txt"))
-vista = VistaRestaurante()
-controlador = ControladorRestaurante(restaurante, vista)
 
-vista.show()
-sys.exit(app.exec())
+if __name__ == "__main__":
+    main()
